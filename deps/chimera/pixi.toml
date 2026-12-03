@@ -1,0 +1,18 @@
+[workspace]
+name = "pickpocket-chimera"
+channels = ["conda-forge", "bioconda"]
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = "3.12.*"
+numpy = "*"
+pandas = "*"
+pysam = "*"
+bowtie2 = ">=2.5"
+samtools = ">=1.20"
+bedtools = ">=2.31"
+cutadapt = ">=5"
+pytest = "*"
+fastp = ">=1.0"
+cd-hit = ">=4.8"

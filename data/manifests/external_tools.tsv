@@ -1,0 +1,5 @@
+tool	source	version	checked_file	sha256	licence	use
+RIsearch2	https://rth.dk/resources/risearch/download/RIsearch-2.1.tar.gz	2.1 (built from source)	RIsearch-2.1.tar.gz	07b4186308bec4f6375b3ba37041d6a1db5f46d8c0dc422cc0a52083a333e257	GPL-3 (COPYING)	Stage 1 baseline and feature (energy model, no training)
+snoGloBe	https://github.com/scottgroup/snoGloBe	commit f57ff470ddb48dfd6d3071f15f2ed6e3767a01f8	bin/snoGloBe.sav	3c04d59b5a710cb00b4096805b4b4e7d6ec369e3034cca08488a91c60c79aaa7	GPL-3	Stage 1 baseline only: trained on snoRNABase rRNA/snRNA sites (our Gold)
+RIME	https://github.com/tartaglialabIIT/RIME	commit 6868475c672e63aef00239b5fcb2693d1486b4ff	checkpoints/RIMEfull/best_model.pth	2ccf98b78f2852ccf975d20e4610041bca05aa8f0098acb6203f66becb76e4cf	CC BY-NC 4.0	Stage 1 baseline and feature (training excluded snoRNA and rRNA pairs, per its paper)
+Nucleotide Transformer 2B5_multi_species (for RIME)	https://huggingface.co/InstaDeepAI/nucleotide-transformer-2.5b-multi-species (jax_model/; RIME's S3 endpoint unreachable)	jax_model	jax_model/hyperparams.json	ce95108a5dcb6234c6b9cc3606eeb7d68942c65026d9185a4151d862e3e09b34	CC BY-NC-SA 4.0	RIME embeddings

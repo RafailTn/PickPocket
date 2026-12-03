@@ -1,0 +1,11 @@
+run	title	why
+SRR28378901	009_HEK193T_190ASO_rep1	widest ASO set (best chance for H/ACA), HEK cells as in CLASH, PARIS2 and eCLIP
+SRR28378900	009_HEK193T_190ASO_rep2	replicate
+SRR28378911	008_HEK293T_100ASO_rep1	second ASO set, same cells
+SRR28378910	008_HEK293T_100ASO_rep2	replicate
+SRR28378913	007_HEK293T_50ASO_rep1	third ASO set, same cells
+SRR28378912	007_HEK293T_50ASO_rep2	replicate
+SRR28378915	006_HEK293T_input_rep1	no ASO enrichment
+SRR28378923	002_HepG2_no_ribo_50ASO_rep1	second cell line, shared with chimeric eCLIP
+SRR28378922	002_HepG2_no_ribo_50ASO_rep2	replicate
+SRR28378925	001_HepG2_no_ribo_Input_rep1	no ASO enrichment

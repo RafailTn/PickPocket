@@ -1,0 +1,15 @@
+[workspace]
+name = "pickpocket-automl"
+version = "0.1.0"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+# Stage 2 AutoML baseline (AutoGluon tabular, CPU); kept apart from deps/core so its pins cannot move core packages
+[dependencies]
+python = "3.12.*"
+"autogluon.tabular" = "1.6.*"
+pandas = "*"
+numpy = "*"
+scikit-learn = "*"
+# fastai 2.8.7 calls L.starmap, which fastcore 2.x removed ('list' object has no attribute 'starmap')
+fastcore = "<2"

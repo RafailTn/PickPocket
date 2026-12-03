@@ -1,0 +1,20 @@
+# data/ holds inputs; only the manifests are tracked
+data/*
+!data/manifests/
+# results/ is regenerable; only generated reports are tracked
+results/*/*
+!results/*/*/
+results/*/*/*
+!results/*/*/REPORT.md
+!results/*/REPORT.md
+!results/benchmark/FEATURES.md
+deps/*/.pixi/
+__pycache__/
+.pytest_cache/
+# third-party code: fetched from its authors (sources, commits, checksums in data/manifests/external_tools.tsv);
+# only our pixi manifests are tracked
+deps/external/*/*
+!deps/external/*/pixi.toml
+!deps/external/*/pixi.lock
+deps/tools/
+.pytest_cache/

@@ -1,0 +1,14 @@
+[workspace]
+name = "snoglobe"
+channels = ["conda-forge", "bioconda"]
+platforms = ["linux-64"]
+
+# snoGloBe (github.com/scottgroup/snoGloBe, commit in data/manifests/external_tools.tsv): its pickled model needs
+# scikit-learn 0.21.3; pandas/numpy of the same era.
+[dependencies]
+python = "3.7.*"
+scikit-learn = "0.21.3"
+pandas = "0.25.*"
+numpy = "1.17.*"
+biopython = "*"
+bedtools = "2.29.*"

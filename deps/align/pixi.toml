@@ -1,0 +1,8 @@
+[workspace]
+name = "align"
+channels = ["conda-forge", "bioconda"]
+platforms = ["linux-64"]
+
+# MAFFT for the co-conservation features (rRNA of the species panel aligned to human 18S, 5.8S, 28S)
+[dependencies]
+mafft = "7.*"

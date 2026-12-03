@@ -1,0 +1,8 @@
+[workspace]
+name = "pickpocket-predict"
+version = "0.1.0"
+channels = ["conda-forge", "bioconda"]
+platforms = ["linux-64"]
+
+[dependencies]
+intarna = ">=3.4,<4"

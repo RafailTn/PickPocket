@@ -1,0 +1,25 @@
+[workspace]
+name = "rime"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+# RIME (github.com/tartaglialabIIT/RIME, commit in data/manifests/external_tools.tsv), CPU only: Nucleotide
+# Transformer 2.5B embeddings (JAX/haiku, its vendored NT_dependencies) and the RIMEfull classifier (PyTorch).
+[dependencies]
+python = "3.10.*"
+jax = "0.4.23.*"
+jaxlib = "0.4.23.*"
+dm-haiku = "0.0.11.*"
+pytorch = "2.1.*"
+numpy = "1.26.*"
+pandas = "1.5.*"
+boto3 = "*"
+joblib = "*"
+regex = "*"
+tqdm = "*"
+absl-py = "*"
+typing_extensions = "*"
+matplotlib-base = "*"
+
+[pypi-dependencies]
+StrEnum = "==0.4.8"

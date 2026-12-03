@@ -1,0 +1,25 @@
+species	region	record	length	aligned_fraction
+mus_musculus	18S	374088232	1870	0.998
+oryctolagus_cuniculus	18S	283837872	1863	0.994
+sus_scrofa	18S	3348212167	1870	1.000
+canis_lupus_familiaris	18S	1952775362	1869	1.000
+equus_caballus	18S	2868072210	1869	1.000
+loxodonta_africana	18S	2710948913	1867	0.999
+anas_platyrhynchos_platyrhynchos	18S	2925949264	1823	0.975
+anolis_carolinensis	18S	2672793383	1820	0.974
+mus_musculus	5.8S		0	
+oryctolagus_cuniculus	5.8S		0	
+sus_scrofa	5.8S		0	
+canis_lupus_familiaris	5.8S		0	
+equus_caballus	5.8S		0	
+loxodonta_africana	5.8S		0	
+anas_platyrhynchos_platyrhynchos	5.8S		0	
+anolis_carolinensis	5.8S		0	
+mus_musculus	28S	120444900	4730	0.921
+oryctolagus_cuniculus	28S	3412444307	4791	0.923
+sus_scrofa	28S	3348212284	4905	0.951
+canis_lupus_familiaris	28S	1952775363	4752	0.933
+equus_caballus	28S	2868072211	4904	0.953
+loxodonta_africana	28S	2710948923	4934	0.940
+anas_platyrhynchos_platyrhynchos	28S	2925949288	4028	0.791
+anolis_carolinensis	28S	2672777923	3933	0.773

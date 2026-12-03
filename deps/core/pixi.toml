@@ -1,0 +1,19 @@
+[workspace]
+name = "pickpocket-core"
+version = "0.1.0"
+channels = ["conda-forge", "bioconda"]
+platforms = ["linux-64"]
+
+[tasks]
+test = { cmd = "python -m pytest -q ../../src/tests", env = { PYTHONPATH = "../../src" } }
+
+[dependencies]
+python = ">=3.12,<3.13"
+numpy = ">=2,<3"
+pandas = ">=2.2,<3"
+scipy = ">=1.14,<2"
+pyyaml = ">=6,<7"
+pytest = ">=8,<9"
+viennarna = ">=2.6,<3"
+scikit-learn = ">=1.5,<2"
+lightgbm = ">=4.5,<5"
