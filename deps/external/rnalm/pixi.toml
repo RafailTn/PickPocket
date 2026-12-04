@@ -1,0 +1,18 @@
+[workspace]
+name = "rnalm"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+# RNA language models (RNA-FM, ERNIE-RNA, RiNALMo) through MultiMolecule ports on Hugging Face (AGPL-3.0);
+# timing test 2026-12-03, user approval. Weights cached in ./hf (HF_HOME).
+[dependencies]
+python = "3.11.*"
+pytorch-cpu = ">=2.6"
+transformers = ">=5"
+pandas = "*"
+scipy = "*"
+matplotlib-base = "*"
+datasets = "*"
+
+[pypi-dependencies]
+multimolecule = "==0.2.3"
